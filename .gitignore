@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Build outputs
+build/
+dist/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local databases
+*.log
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# .NET generated files
+**/bin/
+**/obj/
+
+# Python build metadata
+*.spec~

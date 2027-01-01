@@ -1,0 +1,1 @@
+using System.Windows; namespace NOVA.Pen.Overlay; public partial class App : Application { }
